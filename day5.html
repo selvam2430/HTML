@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application form</title>
+</head>
+
+<body>
+    <h1>Job Applicaion form</h1>
+    <form>
+        <!-- name -->
+        <label for="">Name :</label>
+        <input type="text" id="fname" name="fname" maxlength="15" minlength="5" placeholder="Enter your name"
+            required><br>
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email" required><br>
+        <!-- number -->
+        <label for="">Ph Number :</label>
+        <input type="number" id="num" name="num" placeholder="Enter num" required pattern="[0-9]{3}-[0-9]{3}-[0-9]
+         {4}"><br>
+        <!-- Position -->
+        <label for="">Position :</label>
+        <select>
+            <option>Select</option>
+            <option>Frondend Developer</option>
+            <option>Backend Developer</option>
+            <option>UI/UX Developer</option>
+        </select><br>
+        <!-- Experience -->
+        <label for="">Experience :</label>
+        <input type="number" id="exp" name="exp" min="1" required><br>
+        <!-- Gender -->
+        <label for="male">Gender : <input type="radio" name="male" id="male" value="name" required >
+         Male</label>
+         <label for="">
+            <input type="radio" > Female
+         </label><br>
+        <!-- Cover Letter -->
+        <label for="">Cover Letter</label>
+        <textarea type="text" placeholder="write comment" rows="3" cols="30"></textarea><br>
+        <!-- Resume Ubload -->
+        <label for="">Resume :</label>
+        <input type="file" /><br>
+        <!-- readonly -->
+        <!-- <input type="text" readonly placeholder="read"><br> -->
+        <!-- button -->
+        <button value="submit">Submit</button>
+        <button type="reset">Clear</button>
+    </form>
+</body>
+<!-- ASSIGNMENT -->
+
+ <form>
+
+        <h1>Registration Form</h1>
+        <label for="fmane">First Name:</label> <br>
+        <input type="text" id="fname" name="fname" placeholder="Fname" required><br> <br>
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lname" placeholder="Lname" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="pass">Password:</label><br>
+        <input type="password" id="pass" name="pass" required><br><br>
+        <label for="contact">Contact:</label><br>
+        <input type="number" id="contact" name="contact" required><br><br>
+         <h4>Choose programming language:</h4>
+         <input type="radio" id="java" value="Java" name="j">
+         <label for="java">Java</label><br>
+         <input type="radio" id="python" value="Python" name="j">
+         <label for="python">Python</label><br>
+         <input type="radio" id="javascript" value="Javascript" name="j">
+         <label for="javascript">Javascript</label><br><br>
+         <label for="dob">Date of Birth:</label>
+         <select id="dob" name="dob">
+            <option value="01">01</option>
+            <option value="02">02</option>
+            <option value="03">03</option>
+            <option value="04">04</option>
+         </select>
+         <select>
+            <option value="j">Jan</option>
+            <option value="f">Feb</option>
+            <option value="m">March</option>
+            <option value="a">April</option>
+         </select>
+        <select>
+            <option value="2004">2004</option>
+            <option value="2003">2003</option>
+            <option value="2002">2002</option>
+            <option value="2001">2001</option>
+        </select><br>
+         <label for="">Address:</label>
+         <textarea name="" id="" rows="3" cols="30px"></textarea><br>
+
+         <button>Submit</button><br><br>
+         <button>Clear</button>
+
+    </form>
+
+</html>

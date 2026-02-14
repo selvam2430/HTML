@@ -1,0 +1,33 @@
+*{
+    margin: 12px;
+
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+}
+
+.box{
+    width: 170px;
+    height: 170px;
+    background-color: lightgray;
+}
+
+#mainBox{
+    width: 170px;
+    height: 170px;
+    background-color: lightcyan;
+}
+
+p,h2,.box{
+    color: chocolate;
+}
+
+input[type="password"]{
+    width: 210px;
+}
+
+section p{
+    font-style: italic;
+}

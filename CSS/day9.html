@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css border</title>
+    <style>
+        *{
+            margin: 0%;
+        }
+        body{
+            background-image: url("/CSS/desktop-4k-sports-car-background.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed  ;
+        }
+        h2{
+            color: aliceblue;
+            background-color: purple;
+            text-align: center;
+            font-style:italic;
+        }
+        .container{
+            box-sizing: border-box;
+            margin-left: 30px;
+            padding-top: 10px;
+            float: left;
+        }
+        
+        .border{
+            height: 200px;
+            width: 300px;
+            background-color: aqua;
+            text-align: center;
+            border: 2px solid black;
+            color: black;
+            margin-top: 20px;
+            align-content: center;
+            border-radius: 8px;
+        }
+        .border2{
+            height: 200px;
+            width: 300px;
+            background-color: aqua;
+            color: black;
+            margin-left: 370px;
+            border: 2px solid black;
+            text-align: center;
+            margin-top: 20px;
+            align-content: center;
+            border-radius: 8px;
+        }
+            
+    </style>
+</head>
+<body>
+    <h2>Box model</h2>
+    <div class="container">
+    <div class="border">
+        box Model 1
+    </div>
+    <div class="border">
+        Box Model 2
+    </div></div>
+    <div class="container">
+    <div class="border2">
+        Box Model 3
+    </div>
+    <div class="border2">
+        Box Model 4
+    </div>
+    </div>
+</body>
+</html>
